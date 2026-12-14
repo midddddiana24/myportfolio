@@ -64,6 +64,31 @@ const realProjects: Project[] = [
     ],
     featured: true,
   },
+  {
+    id: 'tidyspace',
+    slug: 'tidyspace',
+    title: 'TidySpace',
+    category: 'personal',
+    shortDescription: 'A Windows 11 organizer that previews where files, folders and app shortcuts will go before you move them.',
+    fullDescription: 'I built TidySpace to clean up Downloads and the Windows Desktop without losing track of files. Each preview pairs the original name with the proposed destination. You can change the destination, uncheck individual items and undo a batch even after restarting the app.',
+    image: '/assets/projects/tidyspace-overview.png',
+    gallery: ['/assets/projects/tidyspace-overview.png', '/assets/projects/tidyspace-preview.png', '/assets/projects/tidyspace-apps.png'],
+    technologies: ['Python', 'PySide6', 'SQLite', 'Windows Shell'],
+    tools: ['PyInstaller', 'Git'],
+    githubUrl: 'https://github.com/midddddiana24/TidySpace',
+    date: '2026',
+    status: 'completed',
+    role: 'Desktop app developer',
+    type: 'desktop-app',
+    problem: 'Moving a whole folder can break project paths. A newer file can also take the original name before a user tries to undo a cleanup.',
+    solution: 'TidySpace flags recognizable projects, records each move in SQLite and checks both locations before restoring an item. If the original name is occupied or the moved item has changed, it skips the restore and explains why.',
+    features: [
+      'Preview file destinations by type and move selected folders intact',
+      'Compare possible duplicates by size, SHA-256 and byte content without deleting files',
+      'Create and group Desktop shortcuts while keeping installed programs in place',
+      'Review individual results and undo eligible moves from the local history',
+    ],
+  },
 ]
 
 // ── Sample tiles ────────────────────────────────────

@@ -49,6 +49,7 @@ export type ProjectStatus =
   | 'planned'
 
 export type ProjectType =
+  | 'desktop-app'
   | 'web-app'
   | 'mobile-app'
   | 'api'
